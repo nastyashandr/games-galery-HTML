@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header>
+      <h1 id="home">World of games</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#mounth">Game of the month</a></li>
+          <li><a href="#top">Top-3</a></li>
+          <li><a href="#search">Search</a></li>
+          <li><a href="#about">About us</a></li>
+        </ul>
+      </nav>
+      <form name="search-game" autocomplete="off">
+        <fieldset>
+          <legend id="search">Search game</legend>
+          <label for="game-search">Enter game name</label>
+          <input type="search" id="game-search" name="game" />
+          <br />
+          <label>
+            Select a category
+            <select name="genre">
+              <option value="open">Open world</option>
+              <option value="action">Action</option>
+              <option value="story">Story</option>
+            </select>
+          </label>
+          <br />
+          <label>
+            Choose a platform
+            <select name="platform">
+              <option value="pc">PC</option>
+              <option value="ps">PlayStation</option>
+              <option value="xb">Xbox</option>
+            </select>
+          </label>
+          <br />
+          <label>
+            Enter the year of release
+            <input type="number" />
+          </label>
+          <br />
+          <button type="submit">Search</button>
+        </fieldset>
+      </form>
+    </header>
+    <main>
+      <article>
+        <section>
+          <h2 id="mounth">Game of the month</h2>
+          <h3>Red Dead Redemption 2</h3>
+          <h4>
+            The most detailed game in history, an epic western from the creators
+            of GTA.
+          </h4>
+          <h5>Immersion in the era of the Wild West's twilight</h5>
+          <p>
+            Red Dead Redemption 2 is not just a game, but a living, breathing
+            world set in America in 1899. You play as Arthur Morgan, a senior
+            member of the Van der Linde gang, forced to go on the run after a
+            botched robbery. You will not only have to survive in harsh
+            conditions, but also make choices that determine the fate of Arthur
+            and his companions against the backdrop of the relentless advance of
+            civilization and law.
+          </p>
+          <p>
+            The game set new standards for the industry thanks to its incredible
+            attention to detail: from realistic simulation of character needs
+            (hunger, clothing cleanliness, horse care) to a dynamic ecosystem
+            where every animal lives its own life and every stranger on the road
+            has their own story.
+          </p>
+        </section>
+        <section>
+          <ul>
+            <li><time datetime="2018-10-26">Release date: 26.10.2018</time></li>
+            <li>
+              Platforms:
+              <ul>
+                <li><abbr title="PlayStation 4">PS4</abbr></li>
+                <li><abbr title="Xbox One">Xbox</abbr></li>
+                <li><abbr title="PC (Windows)">PC</abbr></li>
+                <li><abbr title="Google Stadia">Google</abbr></li>
+              </ul>
+            </li>
+            <li>Genre: Action-adventure</li>
+            <li>Publisher: Rockstar Games</li>
+          </ul>
+        </section>
+      </article>
+      <article>
+        <section>
+          <figure>
+            <img src="RDR2.img" alt="Cover of the game" width="200" />
+            <figcaption>
+              Arthur Morgan in thought against the backdrop of the majestic
+              landscapes of Ambarino. The shot showcases the game's signature
+              cinematic visual quality and its atmosphere of solitude across the
+              dying West.
+            </figcaption>
+          </figure>
+        </section>
+        <section>
+          <figure>
+            <video width="500" controls>
+              <source src="RDR2.webm" type="video/webm" />
+              <source src="RDR2.mp4" type="video/mp4" />
+            </video>
+            <figcaption>
+              Immerse yourself in the atmosphere of the game through this iconic
+              trailer, showcasing key plot moments, the scale of the world, and
+              the moral dilemmas facing Arthur Morgan.
+            </figcaption>
+          </figure>
+        </section>
+      </article>
+      <article>
+        <section>
+          <h3>Ratings</h3>
+          <table>
+            <caption>
+              Leaderboard
+            </caption>
+            <thead>
+              <tr>
+                <th>Edition / Platform</th>
+                <th>Assessment</th>
+                <th>Brief conclusion</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Metacritic (PS4)</td>
+                <td>
+                  97/100
+                  <meter id="t1" min="0" max="100" value="97">97</meter>
+                </td>
+                <td>
+                  Outstanding achievement. This is the most vivid and immersive
+                  open world ever created.
+                </td>
+              </tr>
+              <tr>
+                <td>IGN</td>
+                <td>
+                  10/10
+                  <meter id="t2" min="0" max="10" value="10">10</meter>
+                </td>
+                <td>
+                  A magnificent masterpiece of storytelling. One of the best
+                  games of its generation.
+                </td>
+              </tr>
+              <tr>
+                <td>GameSpot</td>
+                <td>
+                  9/10
+                  <meter id="t3" min="0" max="10" value="9">9</meter>
+                </td>
+                <td>
+                  An astonishing technical showcase combined with a touching
+                  story about a gang's survival against the backdrop of a
+                  changing world
+                </td>
+              </tr>
+              <tr>
+                <td>Canoby</td>
+                <td>
+                  9/10
+                  <meter id="t4" min="0" max="10" value="9">9</meter>
+                </td>
+                <td>
+                  Not a game, but an interactive Hollywood blockbuster. Only
+                  boring for those who don't enjoy slow, thoughtful gameplay.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </article>
+      <article>
+        <section>
+          <h3 id="top">Hall of Fame: Top 3 Games of All Time</h3>
+          <form>
+            <fieldset>
+              <legend>Sorting and filter</legend>
+              <label
+                >By rating <input type="radio" name="sort" value="rating" />
+              </label>
+              <br />
+              <label
+                >By year of release
+                <input type="radio" name="sort" value="year" />
+              </label>
+              <br />
+              <label
+                >By popularity
+                <input type="radio" name="sort" value="popularity" />
+              </label>
+              <br />
+              <label>
+                Choose genres
+                <select multiple>
+                  <option value="open">Open world</option>
+                  <option value="action">Action</option>
+                  <option value="story">Story</option>
+                </select>
+              </label>
+              <br />
+              <button type="submit">Apply filters</button>
+              <button type="reset">Reset</button>
+            </fieldset>
+          </form>
+        </section>
+        <section>
+          <ol reversed>
+            <li>
+              <article>
+                <h4>The Witcher 3: Wild Hunt</h4>
+                <p><time datetime="2015">2015</time></p>
+                <p>
+                  <meter value="93" min="0" max="100">93/100</meter>
+                  93/100
+                </p>
+                <blockquote cite="https://ign.com">
+                  <p>
+                    A landmark in open-world design with incredible writing and
+                    meaningful choices that set a new standard for RPGs.
+                  </p>
+                </blockquote>
+                <h5>Platforms</h5>
+                <ul>
+                  <li>PC</li>
+                  <li>PlayStation 4</li>
+                  <li>Xbox One</li>
+                  <li>Nintendo Switch</li>
+                </ul>
+              </article>
+            </li>
+
+            <li>
+              <article>
+                <h4>The Legend of Zelda: Ocarina of Time</h4>
+                <p><time datetime="1998">1998</time></p>
+                <p>
+                  <meter value="99" min="0" max="100">99/100</meter>
+                  99/100
+                </p>
+                <blockquote cite="https://ign.com">
+                  <p>
+                    Revolutionary 3D gameplay that defined adventure games for a
+                    generation and remains timeless decades later.
+                  </p>
+                </blockquote>
+                <h5>Platforms</h5>
+                <ul>
+                  <li>Nintendo 64</li>
+                  <li>GameCube</li>
+                  <li>Nintendo 3DS</li>
+                </ul>
+              </article>
+            </li>
+
+            <li>
+              <article>
+                <h4>Half-Life 2</h4>
+                <p><time datetime="2004">2004</time></p>
+                <p>
+                  <meter value="96" min="0" max="100">96/100</meter>
+                  96/100
+                </p>
+                <blockquote cite="https://ign.com">
+                  <p>
+                    A masterpiece of storytelling and physics-based gameplay
+                    that changed how we think about first-person shooters.
+                  </p>
+                </blockquote>
+                <h5>Platforms</h5>
+                <ul>
+                  <li>PC</li>
+                  <li>Xbox</li>
+                  <li>Xbox 360</li>
+                  <li>PlayStation 3</li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </section>
+      </article>
+    </main>
+    <aside>
+      <div>
+        <h4>Quick News & Updates</h4>
+        <p>
+          February 15, 2024: Grand Theft Auto VI enters final stage of
+          development, targeting Fall 2025 release window.
+        </p>
+        <p>
+          January 30, 2024: PlayStation 5 Pro specifications leaked -
+          significant GPU upgrade confirmed.
+        </p>
+        <p>
+          January 22, 2024: Nintendo announces Switch successor for 2024 holiday
+          season.
+        </p>
+        <p>
+          December 10, 2023: The Game Awards 2023 - Baldur's Gate 3 wins Game of
+          the Year.
+        </p>
+      </div>
+      <div>
+        <h4>Submit a Game</h4>
+        <form>
+          <fieldset>
+            <legend>Submit game form</legend>
+            <label for="game-title"
+              >Game title
+              <input type="text" id="game-title" name="game_title" />
+            </label>
+            <br />
+            <label for="release-year"
+              >Release year
+              <input type="number" id="release-year" name="release_year" />
+            </label>
+            <br />
+            <label>
+              Primary genre
+              <select>
+                <option>Action</option>
+                <option>RPG</option>
+                <option>Adventure</option>
+              </select>
+            </label>
+            <br />
+            <label>
+              Platform(s)
+              <br />
+              <label> PC <input type="checkbox" /> </label>
+              <label> PS5 <input type="checkbox" /> </label>
+              <label> Xbox <input type="checkbox" /> </label>
+              <br />
+              <label>
+                Brief description
+                <br />
+                <textarea></textarea>
+              </label>
+              <br />
+              <button type="submit">Send</button>
+            </label>
+          </fieldset>
+        </form>
+      </div>
+    </aside>
+    <footer>
+      <div id="about">
+        The Ultimate Video Games Hub © 2024 <br />
+        All game titles, content, and trademarks are property of their
+        respective owners. This site is a fan-made educational project for video
+        game enthusiasts.
+      </div>
+      <div>
+        Content Rating: <br />
+        This site may contain content inappropriate for children. We follow
+        ESRB/PEGI rating guidelines. Recommended age: 13+
+      </div>
+      <div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#mounth">Game of the month</a></li>
+            <li><a href="#top">Top-3</a></li>
+            <li><a href="#search">Search</a></li>
+            <li><a href="#about">About us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div>
+        Connect With Us
+        <ul>
+          <li>
+            <a href="https://doka.guide/html/textarea/" target="_blank"
+              >Twitter/X</a
+            >
+          </li>
+          <li>
+            <a href="https://doka.guide/html/textarea/" target="_blank"
+              >YouTube
+            </a>
+          </li>
+          <li>
+            <a href="https://doka.guide/html/textarea/" target="_blank"
+              >Discord</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
